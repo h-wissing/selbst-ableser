@@ -48,6 +48,7 @@ Details, Bedrohungsmodell und Entwurfsentscheidungen: [docs/architektur.md](docs
   * IMST iU893A-XL — wird nicht automatisch erkannt, daher mit `-port` angeben (z. B. `-port /dev/ttyACM0`)
   * Innotas [Mobile Datensammler](https://www.innotas.de/mobile-datensammler), basierend auf Radiocraft RC1180-MBUS3
   * RTL-SDR-Sticks (z. B. Nooelec NESDR) über [rtl_433](https://github.com/merbanan/rtl_433) — `-receiver rtl433`; rtl_433 wird separat installiert und ist nicht Teil dieser Verteilung
+  * ESP32 mit Funkmodul (z. B. Heltec V3) und [esphome-wmbus-bridge-rawonly](https://github.com/Kustonium/esphome-wmbus-bridge-rawonly), per USB angeschlossen — `-receiver esphome -port …`, Einrichtung siehe [docs/esphome.md](docs/esphome.md)
 * Windows oder Linux 
 
 Ohne eigenen Rechner und USB-Empfänger: Der [funk-ableser](https://selbst-ableser.de/funk-ableser.html)

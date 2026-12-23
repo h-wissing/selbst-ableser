@@ -74,6 +74,7 @@ var ErrCorruptFrame = errors.New("receiver: corrupt frame")
 var devices = map[string]Device{
 	imstDevice{}.Name():    imstDevice{},
 	innotasDevice{}.Name(): innotasDevice{},
+	esphomeDevice{}.Name(): esphomeDevice{},
 }
 
 // DefaultDeviceName is what an installation gets that never says
